@@ -1,0 +1,10 @@
+<resources>
+
+    <string name="app_name">My Application</string>
+    <string name="tv_Saludo">Ingresa tu saludo</string>
+    <string name="btn_Saludo">Dame Click</string>
+    <string name="hola_mundo">Hola Mundo</string>
+    <string name="hint_saludo">Escribe tu saludo aquí</string>
+    <string name="registrar_saludo">Registrar Saludo</string>
+    <string name="saludo_registrado_exito">Tu saludo ha sido registrado con éxito</string>
+</resources>
